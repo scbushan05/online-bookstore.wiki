@@ -1,4 +1,4 @@
-# Online Book Store: An E-commerce web application
+## Online Book Store: An E-commerce web application
 
 ![bookstore](https://imagehost.imageupload.net/2020/02/28/Screenshot-2020-02-22-at-5.31.21-PM.png)
 
