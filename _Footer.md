@@ -1,0 +1,1 @@
+Copyright © 2020 B2 Tech. All rights reserved.
