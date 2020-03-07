@@ -45,4 +45,6 @@ Once you download the starter files, extract it. Copy all the image folders to a
 
 ***
 
-**Read more:** Watch the video tutorial on my youtube channel @ [B2 Tech](https://www.youtube.com/playlist?list=PLA7e3zmT6XQV-cpMmPzjI1GyVHZIsHLiH)
+**Read more:** 
+
+Watch the video tutorial on my youtube channel @ [B2 Tech](https://www.youtube.com/playlist?list=PLA7e3zmT6XQV-cpMmPzjI1GyVHZIsHLiH)
