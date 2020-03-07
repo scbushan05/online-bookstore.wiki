@@ -1,1 +1,1 @@
-Copyright © 2020 B2 Tech. All rights reserved.
+Copyright © 2020 [B2 Tech](https://www.youtube.com/b2tech). All rights reserved.
