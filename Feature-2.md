@@ -1,1 +1,3 @@
 **Feature 2** is all about designing the user interface. We will install bootstrap 4, jquery and font-awesome library to the angular application. We also download a template from the internet and integrate it with the angular application. Along the way, we will learn how to use google fonts with the angular application, how to fix common template errors while integrating with the angular application.
+
+![feature-1](https://i.ibb.co/DQ26Md8/feature-2-image-edited.jpg)
