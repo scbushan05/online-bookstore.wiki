@@ -44,9 +44,3 @@ We need more database records to work with some of the advance features in angul
 [Feature 2 Starter files](https://drive.google.com/file/d/1fARouYamTCS9IqDnvxGDYinx4oIIEq3o/view)
 
 Once you download the starter files, extract it. Copy all the image folders to assets folder in angular application and then open the updated queries script file in MySQL workbench, execute all the queries.
-
-***
-
-**Read more:** 
-
-Watch the video tutorial on my youtube channel @ [B2 Tech](https://www.youtube.com/playlist?list=PLA7e3zmT6XQV-cpMmPzjI1GyVHZIsHLiH)
